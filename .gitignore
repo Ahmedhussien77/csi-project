@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Tools and editors
+.vscode/
+.idea/
+*.log
+
+# Freebuff local files
+.freebuff/
+
+# Local app data
+*.db
+*.sqlite
+scans/
+reports/
